@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Skill Reforma Tributária do Consumo — Kircinus">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2E4F"/>
+      <stop offset="0.55" stop-color="#0E4D3C"/>
+      <stop offset="1" stop-color="#127A5B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#E8C766"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect y="312" width="1280" height="8" fill="url(#gold)"/>
+  <g fill="none" stroke="#E8C766" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(70,58)">
+    <circle cx="100" cy="14" r="9" fill="#E8C766" stroke="none"/>
+    <line x1="100" y1="23" x2="100" y2="168"/>
+    <line x1="18" y1="46" x2="182" y2="46"/>
+    <path d="M18 46 L-12 108 M18 46 L48 108"/>
+    <path d="M-22 108 A40 18 0 0 0 58 108 Z" fill="rgba(232,199,102,0.18)"/>
+    <path d="M182 46 L152 108 M182 46 L212 108"/>
+    <path d="M142 108 A40 18 0 0 0 222 108 Z" fill="rgba(232,199,102,0.18)"/>
+    <line x1="58" y1="190" x2="142" y2="190"/>
+    <line x1="100" y1="168" x2="100" y2="190"/>
+  </g>
+  <text x="360" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="6" fill="#E8C766">KIRCINUS · AGENT SKILLS</text>
+  <text x="356" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF">Reforma Tributária do Consumo</text>
+  <text x="360" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#D7E8DF">Legislação oficial em Markdown + Calculadora de Tributos da RFB</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">
+    <rect x="360" y="248" width="118" height="40" rx="20" fill="rgba(255,255,255,0.14)"/><text x="419" y="275" text-anchor="middle" fill="#FFFFFF">IBS</text>
+    <rect x="492" y="248" width="118" height="40" rx="20" fill="rgba(255,255,255,0.14)"/><text x="551" y="275" text-anchor="middle" fill="#FFFFFF">CBS</text>
+    <rect x="624" y="248" width="252" height="40" rx="20" fill="rgba(255,255,255,0.14)"/><text x="750" y="275" text-anchor="middle" fill="#FFFFFF">Imposto Seletivo</text>
+    <rect x="890" y="248" width="252" height="40" rx="20" fill="rgba(255,255,255,0.14)"/><text x="1016" y="275" text-anchor="middle" fill="#FFFFFF">EC 132 · LC 214</text>
+  </g>
+</svg>
