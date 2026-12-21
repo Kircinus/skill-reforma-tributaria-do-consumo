@@ -1,4 +1,4 @@
-# legislacao-reforma-tributaria
+# Skill para Reforma Tributária do Consumo
 
 Skill em padrão aberto (Agent Skills) sobre a Reforma Tributária do
 consumo, com duas frentes:
