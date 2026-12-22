@@ -2,11 +2,11 @@
 norma: "Portaria RFB nº 501, de 20 de dezembro de 2024"
 numero: "501/2024"
 data: "2024-12-20"
-fonte: "https://marizadvogados.com.br/wp-content/uploads/2025/06/5Portaria-RFB-n.-501-de-20.12.2024.pdf"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142233/visao/vigente"
 fonte_portal: "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/portaria-rfb-no-501-de-20-de-dezembro-de-2024"
 data_conversao: "2026-12-10"
 conversor: "pdftotext 24.02.0 (layout) + formatação própria"
-observacao: "A página do portal da Receita Federal retornou HTTP 403; o texto usado é a republicação do DOU (publicado em 26/12/2024, edição 248, seção 1, página 20)."
+observacao: "Texto conferido com a fonte oficial Normas/RFB e DOU de 26/12/2024, edição 248, seção 1, página 20; vigente (referenciada pela Portaria RFB nº 763/2026, art. 3º, § 1º)."
 ---
 
 DIÁRIO OFICIAL DA UNIÃO

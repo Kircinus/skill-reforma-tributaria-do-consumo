@@ -2,11 +2,11 @@
 norma: "Portaria Conjunta MF/CGIBS nº 7, de 30 de abril de 2026"
 numero: "7/2026"
 data: "2026-04-30"
-fonte: "https://cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf"
+fonte: "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf"
 fonte_portal: "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/portaria-conjunta-mf-cgibs-no-7-de-30-de-abril-de-2026"
 data_conversao: "2026-12-10"
 conversor: "pdftotext 24.02.0 (layout) + formatação própria"
-observacao: "A página do portal da Receita Federal retornou HTTP 403; o texto usado é o PDF oficial do sítio do CGIBS (mesmo documento, SEI/MGI 60959979)."
+observacao: "PDF oficial do CGIBS (SEI/MGI 60959979); texto confirmado também no Normas/RFB (Port. Conj. MF/CGIBS nº 7/2026, DOU 30/04/2026, seção 1-C, página 4, vigente)."
 ---
 
 MINISTÉRIO DA FAZENDA

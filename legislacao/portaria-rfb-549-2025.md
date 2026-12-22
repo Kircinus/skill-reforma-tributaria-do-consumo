@@ -2,12 +2,14 @@
 norma: "Portaria RFB nº 549, de 13 de junho de 2025"
 numero: "549/2025"
 data: "2025-06-13"
-fonte: "https://reformatributaria.sefin.ro.gov.br/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE3LCJwdXIiOiJibG9iX2lkIn19--8860cd8c0afdb34306972f1e645c6f5793613ac0/PORTARIA-RFB-No-549-DE-13-DE-JUNHO-DE-2025-PORTARIA-RFB-No-549-DE-13-DE-JUNHO-DE-2025-DOU-Imprensa-Nacional.pdf?disposition=attachment"
+fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144661/visao/vigente"
 fonte_portal: "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/portaria-rfb-no-549-de-13-de-junho-de-2025"
 data_conversao: "2026-12-10"
 conversor: "pdftotext 24.02.0 (layout) + formatação própria"
-observacao: "A página do portal da Receita Federal retornou HTTP 403; o texto usado é a republicação do DOU (publicado em 17/06/2025, edição 113, seção 1, página 95)."
+observacao: "REVOGADA pela Portaria RFB nº 763, de 19/11/2026 (DOU 23/11/2026), art. 14, I. Mantida como texto histórico; para o Piloto RTC-CBS vigente, ver portaria-rfb-763-2026.md."
 ---
+
+> **REVOGADA** pela Portaria RFB nº 763, de 19 de novembro de 2026 (DOU de 23/11/2026). Texto mantido apenas como histórico — não usar como norma vigente do Piloto RTC-CBS.
 
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 17/06/2025 | Edição: 113 | Seção: 1 | Página: 95

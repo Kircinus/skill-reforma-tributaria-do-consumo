@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10",
+  "gerado_em": "2026-12-22",
   "arquivos": [
     {
       "arquivo": "ec-132-2023.md",
@@ -66,36 +66,49 @@
       "norma": "Portaria RFB nº 501, de 20 de dezembro de 2024",
       "numero": "501/2024",
       "data": "2024-12-20",
-      "origem": "https://marizadvogados.com.br/wp-content/uploads/2025/06/5Portaria-RFB-n.-501-de-20.12.2024.pdf",
-      "sha256": "c53effbebd26bc693c9adaa16c0b3976bcf06ba92778c1582dba3a33c0b31758",
+      "origem": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142233/visao/vigente",
+      "sha256": "e0e91b53386a2a76d17bc10daf5d8602b7a86f6f07a73d02dbdb38be304683d8",
       "conversor": "pdftotext 24.02.0 (layout) + formatação própria",
-      "data_conversao": "2026-12-10",
+      "data_conversao": "2026-12-22",
       "status": "ok",
-      "tamanho_bytes": 15304
+      "tamanho_bytes": 15310
     },
     {
       "arquivo": "portaria-rfb-549-2025.md",
       "norma": "Portaria RFB nº 549, de 13 de junho de 2025",
       "numero": "549/2025",
       "data": "2025-06-13",
-      "origem": "https://reformatributaria.sefin.ro.gov.br/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE3LCJwdXIiOiJibG9iX2lkIn19--8860cd8c0afdb34306972f1e645c6f5793613ac0/PORTARIA-RFB-No-549-DE-13-DE-JUNHO-DE-2025-PORTARIA-RFB-No-549-DE-13-DE-JUNHO-DE-2025-DOU-Imprensa-Nacional.pdf?disposition=attachment",
-      "sha256": "bc6dca3285df2cb3e27ebc27937fa1781e8b9ab0eac859ad9bf56bfb54b19e05",
+      "origem": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144661/visao/vigente",
+      "sha256": "8f30d4f1af674c3273bbfc7bcc59885244fcbae7c8d818dcc8ab8fd38fe3118c",
       "conversor": "pdftotext 24.02.0 (layout) + formatação própria",
-      "data_conversao": "2026-12-10",
-      "status": "ok",
-      "tamanho_bytes": 7039
+      "data_conversao": "2026-12-22",
+      "status": "revogada",
+      "tamanho_bytes": 7009,
+      "revogada_por": "Portaria RFB nº 763, de 19 de novembro de 2026 (DOU 23/11/2026)"
     },
     {
       "arquivo": "portaria-conjunta-mf-cgibs-7-2026.md",
       "norma": "Portaria Conjunta MF/CGIBS nº 7, de 30 de abril de 2026",
       "numero": "7/2026",
       "data": "2026-04-30",
-      "origem": "https://cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
-      "sha256": "f174aa8e7a908fa25534154416e5b1916df7027e0edffc4cc95dc27076d73307",
+      "origem": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
+      "sha256": "5bb30316cf956b7d652fbfd8ad5e2c387a3fb234dcbe31962953227d27fa30bb",
       "conversor": "pdftotext 24.02.0 (layout) + formatação própria",
-      "data_conversao": "2026-12-10",
+      "data_conversao": "2026-12-22",
       "status": "ok",
-      "tamanho_bytes": 2117
+      "tamanho_bytes": 2140
+    },
+    {
+      "arquivo": "portaria-rfb-763-2026.md",
+      "norma": "Portaria RFB nº 763, de 19 de novembro de 2026",
+      "numero": "763/2026",
+      "data": "2026-11-19",
+      "origem": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154673/visao/vigente",
+      "sha256": "a1e9422efa6d0482215cf0dbb0ff10a4b5cffcaba9893a387ac26166127158ea",
+      "conversor": "formatação própria a partir do texto oficial (Normas/RFB e DOU 23/11/2026)",
+      "data_conversao": "2026-12-22",
+      "status": "ok",
+      "tamanho_bytes": 9838
     }
   ]
 }
