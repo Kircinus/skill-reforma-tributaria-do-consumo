@@ -169,7 +169,8 @@ No Windows, o caminho pessoal do Claude Code é `%USERPROFILE%\.claude\skills\le
 | [`legislacao/decreto-12955-2026.md`](legislacao/decreto-12955-2026.md) | Decreto nº 12.955, de 29 de abril de 2026 (regulamento da CBS) |
 | [`legislacao/resolucao-cgibs-6-2026.md`](legislacao/resolucao-cgibs-6-2026.md) | Resolução CGIBS nº 6, de 30 de abril de 2026 (regulamento do IBS) |
 | [`legislacao/portaria-rfb-501-2024.md`](legislacao/portaria-rfb-501-2024.md) | Portaria RFB nº 501, de 20 de dezembro de 2024 |
-| [`legislacao/portaria-rfb-549-2025.md`](legislacao/portaria-rfb-549-2025.md) | Portaria RFB nº 549, de 13 de junho de 2025 |
+| [`legislacao/portaria-rfb-549-2025.md`](legislacao/portaria-rfb-549-2025.md) | Portaria RFB nº 549, de 13 de junho de 2025 (**revogada** pela Portaria RFB nº 763/2026; texto histórico) |
+| [`legislacao/portaria-rfb-763-2026.md`](legislacao/portaria-rfb-763-2026.md) | Portaria RFB nº 763, de 19 de novembro de 2026 (Piloto RTC-CBS vigente) |
 | [`legislacao/portaria-conjunta-mf-cgibs-7-2026.md`](legislacao/portaria-conjunta-mf-cgibs-7-2026.md) | Portaria Conjunta MF/CGIBS nº 7, de 30 de abril de 2026 |
 | [`legislacao/manifest.json`](legislacao/manifest.json) | Manifesto da coleção: origem, conversor, data de conversão e hash SHA-256 de cada arquivo |
 

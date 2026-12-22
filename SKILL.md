@@ -1,6 +1,8 @@
 ---
 name: legislacao-reforma-tributaria
-description: Lê e responde sobre a legislação da Reforma Tributária do consumo a partir dos textos oficiais em Markdown, com conversão em massa de PDF, DOCX e HTML. Use quando o usuário perguntar sobre a legislação da Reforma Tributária, um artigo ou norma específica, ou a conversão de documentos jurídicos para Markdown.
+description: Lê e responde sobre a legislação da Reforma Tributária do consumo a partir dos textos oficiais em Markdown, com conversão em massa de PDF, DOCX e HTML, e orienta o cálculo de IBS, CBS e Imposto Seletivo pela Calculadora de Tributos da Receita Federal, sem calcular de memória. Use quando o usuário perguntar sobre a legislação da Reforma Tributária, um artigo ou norma específica, pedir cálculo de tributo da reforma, ou a conversão de documentos jurídicos para Markdown.
+metadata:
+  version: "1.1.0"
 ---
 
 # Legislação da Reforma Tributária em Markdown
@@ -17,7 +19,8 @@ Esta skill acompanha, na pasta `legislacao/` ao lado deste `SKILL.md`, os textos
 | `legislacao/decreto-12955-2026.md` | Decreto nº 12.955, de 29 de abril de 2026 (regulamento da CBS) |
 | `legislacao/resolucao-cgibs-6-2026.md` | Resolução CGIBS nº 6, de 30 de abril de 2026 (regulamento do IBS) |
 | `legislacao/portaria-rfb-501-2024.md` | Portaria RFB nº 501, de 20 de dezembro de 2024 |
-| `legislacao/portaria-rfb-549-2025.md` | Portaria RFB nº 549, de 13 de junho de 2025 |
+| `legislacao/portaria-rfb-549-2025.md` | Portaria RFB nº 549, de 13 de junho de 2025 (**revogada** pela Portaria RFB nº 763/2026; mantida como texto histórico) |
+| `legislacao/portaria-rfb-763-2026.md` | Portaria RFB nº 763, de 19 de novembro de 2026 (Piloto RTC-CBS vigente; revoga as Portarias RFB nº 549/2025 e nº 596/2025) |
 | `legislacao/portaria-conjunta-mf-cgibs-7-2026.md` | Portaria Conjunta MF/CGIBS nº 7, de 30 de abril de 2026 |
 | `legislacao/manifest.json` | Manifesto da coleção: origem oficial, conversor, data de conversão e hash SHA-256 de cada arquivo |
 
